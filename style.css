@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    width: 100%;
+    background-color: rgb(15, 15, 15);
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    text-align: center;
+    display: inline-block;
+    justify-content: center;
+}
+nav ul li{
+    display: inline-block;
+      align-items: center;   
+    
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: aliceblue;
+    padding-left: 50px;
+    padding-right: 40px;
+    border-right: 1px solid rgb(154, 101, 175);
+    padding-right: 0px, 4px;
+}
+nav ul li a:hover{
+    color: rgb(165, 47, 201);
+    transition: 0.2s;
+}
+nav ul{
+    padding: 6px, 25px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+nav ul{
+    /* align-items: center; */
+}
+    .last-menu{
+        border-right: none;
+    }
+    /* her section */
+    .hero-section{
+        width: 100%;
+        height: 100vh;
+    background-image: url('bg.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    }
+    .hero-box{
+        width: 400px;
+        height: 250px;
+        position: absolute;
+        border: 10px solid;
+    border-color: rgb(72, 49, 94);
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+        background-color: rgb(204, 98, 218);
+        color: aliceblue;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+    .btn-group button{
+
+        border: none;
+        background-color: rgb(178, 88, 206);
+        padding: 15px, 40px;
+        padding-left: 10px;
+        padding-right: 10px;
+        font-size: 20px;
+        color: aliceblue;
+        font-weight: bold;
+        border-radius: 20px;
+
+    }
+    .btn-group button:hover{
+        background-color: rgb(109, 46, 168);
+        transition: 0.2s;
+    }
